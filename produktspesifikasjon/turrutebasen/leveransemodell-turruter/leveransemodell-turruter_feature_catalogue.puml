@@ -33,17 +33,24 @@ package "Objekttyper" {
   class Fotrute <<featureType>> {
     + identifikasjon [1] : Identifikasjon
     + navn [0..1] : CharacterString
+    + minDatatype [1] : MinDatatype
   }
 
   class Sykkelrute <<featureType>> {
     + identifikasjon [1] : Identifikasjon
     + navn [0..1] : CharacterString
+    + minDatatype [1] : MinDatatype
   }
 
   class Identifikasjon <<dataType>> {
     + lokalId [1] : CharacterString
     + navnerom [1] : CharacterString
     + versjonId [0..1] : CharacterString
+  }
+
+  class MinDatatype <<dataType>> {
+    + undertype [0..1] : CharacterString
+    + overtype [0..1] : CharacterString
   }
 }
 
