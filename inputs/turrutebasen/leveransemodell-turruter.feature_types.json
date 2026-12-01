@@ -36,6 +36,26 @@
         "type": "CharacterString",
         "cardinality": "0..1",
         "description": "Navn på egenskapen"
+      },
+      {
+        "name": "minDatatype",
+        "type": "MinDatatype",
+        "cardinality": "1",
+        "description": "Test av datatype",
+        "attributes": [
+          {
+            "name": "undertype",
+            "type": "CharacterString",
+            "cardinality": "0..1",
+            "description": "Nummer en"
+          },
+          {
+            "name": "overtype",
+            "type": "CharacterString",
+            "cardinality": "0..1",
+            "description": "nummer to"
+          }
+        ]
       }
     ]
   },
