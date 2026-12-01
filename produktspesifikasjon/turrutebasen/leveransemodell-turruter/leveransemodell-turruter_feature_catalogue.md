@@ -44,6 +44,24 @@ Egenskaper
       <td>Character<wbr />String</td>
       <td>0..1</td>
     </tr>
+    <tr>
+      <td>min<wbr />Datatype</td>
+      <td>Test av datatype</td>
+      <td>Min<wbr />Datatype<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- undertype</td>
+      <td>Nummer en</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- overtype</td>
+      <td>nummer to</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
   </tbody>
 </table>
 
@@ -90,6 +108,24 @@ Egenskaper
     <tr>
       <td>navn</td>
       <td>Navn på ruta</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>min<wbr />Datatype</td>
+      <td>Test av datatype</td>
+      <td>Min<wbr />Datatype<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- under<wbr />Type</td>
+      <td>Nummer en</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- over<wbr />Type</td>
+      <td>Nummer to</td>
       <td>Character<wbr />String</td>
       <td>0..1</td>
     </tr>
