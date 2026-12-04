@@ -1,0 +1,71 @@
+# Open Data Contract Standard (ODCS) v3.1.0 — generert fra datamodellen.
+apiVersion: v3.1.0
+kind: DataContract
+id: urn:odcs:bopliktsomr-de-datamodell-for-ogc-api-features:1.0.0
+version: 1.0.0
+status: active
+name: Bopliktsområde - Datamodell for OGC API Features
+schema:
+- name: Bopliktområde
+  physicalName: bopliktomr_de
+  logicalType: object
+  physicalType: table
+  description: Bopliktområder
+  customProperties:
+  - property: sosiObjektType
+    value: Bopliktområde
+  - property: defaultCrs
+    value: EPSG:25833
+  properties:
+  - name: geometri
+    logicalType: object
+    physicalType: geometry(Geometry,25833)
+    required: true
+    customProperties:
+    - property: geometryType
+      value: Geometry
+    - property: crs
+      value: EPSG:25833
+  - name: lokalId
+    logicalType: string
+    description: lokalId
+    primaryKey: true
+  - name: kommunenavn
+    logicalType: string
+    description: kommunenavn
+  - name: kommunenummer
+    logicalType: string
+    description: kommunenummer
+  - name: forskriftsreferanse
+    logicalType: string
+    description: forskriftsreferanse
+  - name: ikrafttredelse
+    logicalType: string
+    description: ikrafttredelse
+  - name: opphevelse
+    logicalType: string
+    description: opphevelse
+  - name: oppdateringsdato
+    logicalType: string
+    description: oppdateringsdato
+  - name: malemetode
+    logicalType: string
+    description: malemetode
+  - name: gjelderKunDelAvKommunen
+    logicalType: boolean
+    description: gjelderKunDelAvKommunen
+  - name: gjelderForBruktSomHelarsbolig
+    logicalType: boolean
+    description: gjelderForBruktSomHelarsbolig
+  - name: gjelderForBoligIkkeTattIBruk
+    logicalType: boolean
+    description: gjelderForBoligIkkeTattIBruk
+  - name: gjelderForUbebygdBoligtomt
+    logicalType: boolean
+    description: gjelderForUbebygdBoligtomt
+  - name: harUnntakFraSlektskapsunntak
+    logicalType: boolean
+    description: harUnntakFraSlektskapsunntak
+  - name: andreLokaleAvgrensninger
+    logicalType: string
+    description: andreLokaleAvgrensninger
