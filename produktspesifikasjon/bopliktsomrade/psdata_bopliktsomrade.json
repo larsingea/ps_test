@@ -26,9 +26,9 @@
     },
     {
       "specificationScope": {
-        "scopeIdentification": "Bopliktsområder",
+        "scopeIdentification": "Bopliktsområder enkeltflate",
         "level": "dataset",
-        "levelDescription": "Datamodell (SOSI UML (XMI))"
+        "levelDescription": "Datamodell som gjelder for dataleverandører som ikke kan levere sammensatte flater (Multisurface)"
       }
     },
     {
@@ -36,6 +36,13 @@
         "scopeIdentification": "Bopliktområde_multipolygon",
         "level": "dataset",
         "levelDescription": "Bopliktsområder med multipolygoner"
+      }
+    },
+    {
+      "specificationScope": {
+        "scopeIdentification": "Datamodell for OGC API Features",
+        "level": "dataset",
+        "levelDescription": "Datamodell for GeoJSON levert gjennom API"
       }
     }
   ],
@@ -66,6 +73,44 @@
           "deliveryMediumName": "GeoPackage: bopliktsomrader",
           "deliveryService": {
             "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_test/main/produktspesifikasjon/bopliktsomrade/bopliktsomrader/bopliktsomrader.gpkg",
+            "serviceProperty": {
+              "type": "Fil",
+              "value": "Nedlasting"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "GPKG"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "GeoPackage: bopliktsomrader-enkeltflate",
+          "deliveryService": {
+            "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_test/main/produktspesifikasjon/bopliktsomrade/bopliktsomrader-enkeltflate/bopliktsomrader-enkeltflate.gpkg",
+            "serviceProperty": {
+              "type": "Fil",
+              "value": "Nedlasting"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "GPKG"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "GeoPackage: datamodell-for-ogc-api-features",
+          "deliveryService": {
+            "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_test/main/produktspesifikasjon/bopliktsomrade/datamodell-for-ogc-api-features/datamodell-for-ogc-api-features.gpkg",
             "serviceProperty": {
               "type": "Fil",
               "value": "Nedlasting"
@@ -120,6 +165,44 @@
     {
       "delivery": {
         "deliveryMedium": {
+          "deliveryMediumName": "GML/XSD-skjema: bopliktsomrader-enkeltflate",
+          "deliveryService": {
+            "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_test/main/produktspesifikasjon/bopliktsomrade/bopliktsomrader-enkeltflate/schema/xsd/INPUT/bopliktsomrader-enkeltflate.xsd",
+            "serviceProperty": {
+              "type": "Fil",
+              "value": "Nedlasting"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "XSD"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "GML/XSD-skjema: datamodell-for-ogc-api-features",
+          "deliveryService": {
+            "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_test/main/produktspesifikasjon/bopliktsomrade/datamodell-for-ogc-api-features/schema/xsd/INPUT/datamodell-for-ogc-api-features.xsd",
+            "serviceProperty": {
+              "type": "Fil",
+              "value": "Nedlasting"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "XSD"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
           "deliveryMediumName": "JSON Schema: bopliktomrade-multipolygon",
           "deliveryService": {
             "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_test/main/produktspesifikasjon/bopliktsomrade/bopliktomrade-multipolygon/schema/jsonschema/INPUT/bopliktomrademultipolygon/bopliktomrade-multipolygon.json",
@@ -154,6 +237,44 @@
           }
         ]
       }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "JSON Schema: bopliktsomrader-enkeltflate",
+          "deliveryService": {
+            "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_test/main/produktspesifikasjon/bopliktsomrade/bopliktsomrader-enkeltflate/schema/jsonschema/INPUT/bopliktsomraderenkeltflate/bopliktsomrader-enkeltflate.json",
+            "serviceProperty": {
+              "type": "Fil",
+              "value": "Nedlasting"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "JSON Schema"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "JSON Schema: datamodell-for-ogc-api-features",
+          "deliveryService": {
+            "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_test/main/produktspesifikasjon/bopliktsomrade/datamodell-for-ogc-api-features/schema/jsonschema/INPUT/datamodellforogcapifeatures/datamodell-for-ogc-api-features.json",
+            "serviceProperty": {
+              "type": "Fil",
+              "value": "Nedlasting"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "JSON Schema"
+          }
+        ]
+      }
     }
   ],
   "chapterAutofill": {
@@ -161,17 +282,17 @@
     "om_produktet": 5,
     "formaal": 0,
     "bruksomraade": 0,
-    "omfang": 33,
+    "omfang": 54,
     "datainnhold_og_struktur": 0,
     "referansesystem": 0,
     "datakvalitet": 0,
     "datafangst_og_produksjon": 0,
     "vedlikehold": 0,
     "presentasjon": 0,
-    "leveranse": 40,
+    "leveranse": 80,
     "metadata": 0,
     "tilleggsinformasjon": 0,
-    "datamodell": 831
+    "datamodell": 1425
   },
   "specificationContact": "Landbruksdirektoratet"
 }
