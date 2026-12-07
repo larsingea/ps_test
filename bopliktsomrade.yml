@@ -1,3 +1,4 @@
+metadataId: 49415185-d99f-4546-b976-18cfbf167827
 dataset_title: Bopliktsområde
 dataset_abstract: Konsesjonsområder for boplikt
 dataset_organization: Landbruksdirektoratet
@@ -5,6 +6,7 @@ output_directory: produktspesifikasjon
 product_slug: bopliktsomrade
 updated: '2026-11-24'
 outputs: geopackage,jsonschema,xsd,odcs
+target_namespace: https://skjema.geonorge.no/SOSI/produktspesifikasjon/bopliktsomrade/bopliktomrade-multipolygon/1.0
 scopes:
 - name: Bopliktsområder enkeltflate
   url: https://sosi.geonorge.no/svn/SOSI/SOSI%20Del%203/Landbruksdirektoratet/Bopliktsomr%C3%A5der_20260101.xml
