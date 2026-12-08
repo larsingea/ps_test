@@ -49,7 +49,7 @@
      <sc:descriptors>
       <sc:documentation>
        <sc:descriptorValues>
-        <sc:DescriptorValue>Bopliktområder</sc:DescriptorValue>
+        <sc:DescriptorValue>Områder med nedsatt konsesjonsgrense (boplikt) etter konsesjonsloven § 7, med tilhørende forskriftsreferanse og materielle vilkår.</sc:DescriptorValue>
        </sc:descriptorValues>
       </sc:documentation>
      </sc:descriptors>
@@ -67,7 +67,7 @@
        <sc:descriptors>
         <sc:documentation>
          <sc:descriptorValues>
-          <sc:DescriptorValue>lokalId</sc:DescriptorValue>
+          <sc:DescriptorValue>Unik identifikator (UUID) for bopliktområdet.</sc:DescriptorValue>
          </sc:descriptorValues>
         </sc:documentation>
        </sc:descriptors>
@@ -81,7 +81,7 @@
        <sc:descriptors>
         <sc:documentation>
          <sc:descriptorValues>
-          <sc:DescriptorValue>kommunenavn</sc:DescriptorValue>
+          <sc:DescriptorValue>Offisielt navn på kommunen bopliktområdet tilhører, med språk og rekkefølge.</sc:DescriptorValue>
          </sc:descriptorValues>
         </sc:documentation>
        </sc:descriptors>
@@ -95,7 +95,7 @@
        <sc:descriptors>
         <sc:documentation>
          <sc:descriptorValues>
-          <sc:DescriptorValue>kommunenummer</sc:DescriptorValue>
+          <sc:DescriptorValue>Firesifret kommunenummer for kommunen bopliktområdet tilhører.</sc:DescriptorValue>
          </sc:descriptorValues>
         </sc:documentation>
        </sc:descriptors>
@@ -109,7 +109,7 @@
        <sc:descriptors>
         <sc:documentation>
          <sc:descriptorValues>
-          <sc:DescriptorValue>forskriftsreferanse</sc:DescriptorValue>
+          <sc:DescriptorValue>URL til forskrift (Lovdata).</sc:DescriptorValue>
          </sc:descriptorValues>
         </sc:documentation>
        </sc:descriptors>
@@ -123,7 +123,7 @@
        <sc:descriptors>
         <sc:documentation>
          <sc:descriptorValues>
-          <sc:DescriptorValue>ikrafttredelse</sc:DescriptorValue>
+          <sc:DescriptorValue>Tidspunkt for forskriftens ikrafttredelse.</sc:DescriptorValue>
          </sc:descriptorValues>
         </sc:documentation>
        </sc:descriptors>
@@ -137,7 +137,7 @@
        <sc:descriptors>
         <sc:documentation>
          <sc:descriptorValues>
-          <sc:DescriptorValue>opphevelse</sc:DescriptorValue>
+          <sc:DescriptorValue>Tidspunkt for forskriftens opphevelse, dersom fastsatt.</sc:DescriptorValue>
          </sc:descriptorValues>
         </sc:documentation>
        </sc:descriptors>
@@ -151,7 +151,7 @@
        <sc:descriptors>
         <sc:documentation>
          <sc:descriptorValues>
-          <sc:DescriptorValue>oppdateringsdato</sc:DescriptorValue>
+          <sc:DescriptorValue>Tidspunkt for siste endring på objektet.</sc:DescriptorValue>
          </sc:descriptorValues>
         </sc:documentation>
        </sc:descriptors>
@@ -165,7 +165,7 @@
        <sc:descriptors>
         <sc:documentation>
          <sc:descriptorValues>
-          <sc:DescriptorValue>malemetode</sc:DescriptorValue>
+          <sc:DescriptorValue>Metode som ligger til grunn for registrering av bopliktområdene.</sc:DescriptorValue>
          </sc:descriptorValues>
         </sc:documentation>
        </sc:descriptors>
@@ -179,7 +179,7 @@
        <sc:descriptors>
         <sc:documentation>
          <sc:descriptorValues>
-          <sc:DescriptorValue>gjelderKunDelAvKommunen</sc:DescriptorValue>
+          <sc:DescriptorValue>Angir om bopliktområdet kun gjelder deler av kommunen (true) eller hele kommunen (false).</sc:DescriptorValue>
          </sc:descriptorValues>
         </sc:documentation>
        </sc:descriptors>
@@ -193,7 +193,7 @@
        <sc:descriptors>
         <sc:documentation>
          <sc:descriptorValues>
-          <sc:DescriptorValue>gjelderForBruktSomHelarsbolig</sc:DescriptorValue>
+          <sc:DescriptorValue>Angir om nedsatt konsesjonsgrense med boplikt gjelder for bebygd eiendom som er eller har vært brukt som helårsbolig.</sc:DescriptorValue>
          </sc:descriptorValues>
         </sc:documentation>
        </sc:descriptors>
@@ -207,7 +207,7 @@
        <sc:descriptors>
         <sc:documentation>
          <sc:descriptorValues>
-          <sc:DescriptorValue>gjelderForBoligIkkeTattIBruk</sc:DescriptorValue>
+          <sc:DescriptorValue>Angir om nedsatt konsesjonsgrense med boplikt gjelder for bolig under oppføring eller bolig som ikke er tatt i bruk som helårsbolig.</sc:DescriptorValue>
          </sc:descriptorValues>
         </sc:documentation>
        </sc:descriptors>
@@ -221,7 +221,7 @@
        <sc:descriptors>
         <sc:documentation>
          <sc:descriptorValues>
-          <sc:DescriptorValue>gjelderForUbebygdBoligtomt</sc:DescriptorValue>
+          <sc:DescriptorValue>Angir om nedsatt konsesjonsgrense med boplikt gjelder for ubebygd tomt regulert til boligformål.</sc:DescriptorValue>
          </sc:descriptorValues>
         </sc:documentation>
        </sc:descriptors>
@@ -235,7 +235,7 @@
        <sc:descriptors>
         <sc:documentation>
          <sc:descriptorValues>
-          <sc:DescriptorValue>harUnntakFraSlektskapsunntak</sc:DescriptorValue>
+          <sc:DescriptorValue>Angir om kommunen har innført unntak fra slektskapsunntaket.</sc:DescriptorValue>
          </sc:descriptorValues>
         </sc:documentation>
        </sc:descriptors>
@@ -249,7 +249,7 @@
        <sc:descriptors>
         <sc:documentation>
          <sc:descriptorValues>
-          <sc:DescriptorValue>andreLokaleAvgrensninger</sc:DescriptorValue>
+          <sc:DescriptorValue>Andre lokale begrensninger eller vilkår som ikke dekkes av de andre feltene.</sc:DescriptorValue>
          </sc:descriptorValues>
         </sc:documentation>
        </sc:descriptors>

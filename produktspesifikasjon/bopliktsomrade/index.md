@@ -115,7 +115,7 @@ Områder med nedsatt konsesjon er en del av de egenskaper knyttet til en eiendom
 
 
 
-<a href="bopliktsomrader-enkeltflate/bopliktsomrader-enkeltflate_feature_catalogue.png" title="Klikk for stor visning"><img src="bopliktsomrader-enkeltflate/bopliktsomrader-enkeltflate_feature_catalogue.png" alt="Datamodell Bopliktsområder enkeltflate" style="max-width: 100%; height: auto;" /></a>
+<a href="bopliktsomrader-enkeltflate/bopliktsomrader-enkeltflate_diagram_Hoveddiagram_Bopliktomr_der_20260101.svg" title="Klikk for stor visning"><img src="bopliktsomrader-enkeltflate/bopliktsomrader-enkeltflate_diagram_Hoveddiagram_Bopliktomr_der_20260101.svg" alt="Datamodell Bopliktsområder enkeltflate" style="max-width: 100%; height: auto;" /></a>
 
 
 
@@ -125,7 +125,7 @@ Områder med nedsatt konsesjon er en del av de egenskaper knyttet til en eiendom
 
 
 
-<a href="bopliktomrade-multipolygon/bopliktomrade-multipolygon_feature_catalogue.png" title="Klikk for stor visning"><img src="bopliktomrade-multipolygon/bopliktomrade-multipolygon_feature_catalogue.png" alt="Datamodell Bopliktområde_multipolygon" style="max-width: 100%; height: auto;" /></a>
+<a href="bopliktomrade-multipolygon/bopliktomrade-multipolygon_diagram_Hoveddiagram_Bopliktomr_der_20260101.svg" title="Klikk for stor visning"><img src="bopliktomrade-multipolygon/bopliktomrade-multipolygon_diagram_Hoveddiagram_Bopliktomr_der_20260101.svg" alt="Datamodell Bopliktområde_multipolygon" style="max-width: 100%; height: auto;" /></a>
 
 
 

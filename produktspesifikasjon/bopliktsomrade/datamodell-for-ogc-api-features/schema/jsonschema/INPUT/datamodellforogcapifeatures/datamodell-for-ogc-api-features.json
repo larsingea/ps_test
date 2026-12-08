@@ -4,7 +4,7 @@
   "$id": "https://skjema.geonorge.no/SOSI/produktspesifikasjon/bopliktsomrade/datamodell-for-ogc-api-features/datamodellforogcapifeatures/datamodell-for-ogc-api-features.json",
   "definitions": {
     "Bopliktområde": {
-      "description": "Bopliktområder",
+      "description": "Områder med nedsatt konsesjonsgrense (boplikt) etter konsesjonsloven § 7, med tilhørende forskriftsreferanse og materielle vilkår.",
       "type": "object",
       "properties": {
         "@type": {
@@ -14,61 +14,61 @@
           "type": "string"
         },
         "lokalId": {
-          "description": "lokalId",
+          "description": "Unik identifikator (UUID) for bopliktområdet.",
           "type": "string"
         },
         "kommunenavn": {
-          "description": "kommunenavn"
+          "description": "Offisielt navn på kommunen bopliktområdet tilhører, med språk og rekkefølge."
         },
         "kommunenummer": {
-          "description": "kommunenummer",
+          "description": "Firesifret kommunenummer for kommunen bopliktområdet tilhører.",
           "type": "string"
         },
         "forskriftsreferanse": {
-          "description": "forskriftsreferanse",
+          "description": "URL til forskrift (Lovdata).",
           "type": "string"
         },
         "ikrafttredelse": {
-          "description": "ikrafttredelse",
+          "description": "Tidspunkt for forskriftens ikrafttredelse.",
           "type": "string",
           "format": "date-time"
         },
         "opphevelse": {
-          "description": "opphevelse",
+          "description": "Tidspunkt for forskriftens opphevelse, dersom fastsatt.",
           "type": "string",
           "format": "date-time"
         },
         "oppdateringsdato": {
-          "description": "oppdateringsdato",
+          "description": "Tidspunkt for siste endring på objektet.",
           "type": "string",
           "format": "date-time"
         },
         "malemetode": {
-          "description": "malemetode",
+          "description": "Metode som ligger til grunn for registrering av bopliktområdene.",
           "type": "string"
         },
         "gjelderKunDelAvKommunen": {
-          "description": "gjelderKunDelAvKommunen",
+          "description": "Angir om bopliktområdet kun gjelder deler av kommunen (true) eller hele kommunen (false).",
           "type": "boolean"
         },
         "gjelderForBruktSomHelarsbolig": {
-          "description": "gjelderForBruktSomHelarsbolig",
+          "description": "Angir om nedsatt konsesjonsgrense med boplikt gjelder for bebygd eiendom som er eller har vært brukt som helårsbolig.",
           "type": "boolean"
         },
         "gjelderForBoligIkkeTattIBruk": {
-          "description": "gjelderForBoligIkkeTattIBruk",
+          "description": "Angir om nedsatt konsesjonsgrense med boplikt gjelder for bolig under oppføring eller bolig som ikke er tatt i bruk som helårsbolig.",
           "type": "boolean"
         },
         "gjelderForUbebygdBoligtomt": {
-          "description": "gjelderForUbebygdBoligtomt",
+          "description": "Angir om nedsatt konsesjonsgrense med boplikt gjelder for ubebygd tomt regulert til boligformål.",
           "type": "boolean"
         },
         "harUnntakFraSlektskapsunntak": {
-          "description": "harUnntakFraSlektskapsunntak",
+          "description": "Angir om kommunen har innført unntak fra slektskapsunntaket.",
           "type": "boolean"
         },
         "andreLokaleAvgrensninger": {
-          "description": "andreLokaleAvgrensninger",
+          "description": "Andre lokale begrensninger eller vilkår som ikke dekkes av de andre feltene.",
           "type": "string"
         }
       },
