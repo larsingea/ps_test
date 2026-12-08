@@ -2,7 +2,21 @@
 
 **Kilde:** [SOSI UML XMI-fil](https://sosi.geonorge.no/svn/SOSI/SOSI%20Del%203/Landbruksdirektoratet/Bopliktsomr%C3%A5der_Innlesing_20260101.xml)
 
-<a href="bopliktomrade-multipolygon_feature_catalogue.png" title="Klikk for stor visning"><img src="bopliktomrade-multipolygon_feature_catalogue.png" alt="Datamodell Bopliktområde_multipolygon" style="max-width: 100%; height: auto;" /></a>
+#### Hoveddiagram Bopliktområder_20260101
+
+<a href="bopliktomrade-multipolygon_diagram_Hoveddiagram_Bopliktomr_der_20260101.svg" title="Klikk for stor visning"><img src="bopliktomrade-multipolygon_diagram_Hoveddiagram_Bopliktomr_der_20260101.svg" alt="Datamodell Bopliktområde_multipolygon - Hoveddiagram Bopliktområder_20260101" style="max-width: 100%; height: auto;" /></a>
+
+#### Kodelister
+
+<a href="bopliktomrade-multipolygon_diagram_Kodelister.svg" title="Klikk for stor visning"><img src="bopliktomrade-multipolygon_diagram_Kodelister.svg" alt="Datamodell Bopliktområde_multipolygon - Kodelister" style="max-width: 100%; height: auto;" /></a>
+
+#### Realiseringer fra SOSI-del 1
+
+<a href="bopliktomrade-multipolygon_diagram_Realiseringer_fra_SOSI-del_1.svg" title="Klikk for stor visning"><img src="bopliktomrade-multipolygon_diagram_Realiseringer_fra_SOSI-del_1.svg" alt="Datamodell Bopliktområde_multipolygon - Realiseringer fra SOSI-del 1" style="max-width: 100%; height: auto;" /></a>
+
+#### Pakkerealisering Bopliktområder_20260101
+
+<a href="bopliktomrade-multipolygon_diagram_Pakkerealisering_Bopliktomr_der_20260101.svg" title="Klikk for stor visning"><img src="bopliktomrade-multipolygon_diagram_Pakkerealisering_Bopliktomr_der_20260101.svg" alt="Datamodell Bopliktområde_multipolygon - Pakkerealisering Bopliktområder_20260101" style="max-width: 100%; height: auto;" /></a>
 
 #### Bopliktområde
 

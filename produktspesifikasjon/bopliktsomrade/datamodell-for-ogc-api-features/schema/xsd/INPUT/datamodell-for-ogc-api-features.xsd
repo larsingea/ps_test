@@ -3,7 +3,7 @@
   <!--XML Schema document created by ShapeChange - http://shapechange.net/-->
   <element name="Bopliktområde" substitutionGroup="gml:AbstractFeature" type="datamodellforogcapifeatures:BopliktområdeType">
     <annotation>
-      <documentation>Bopliktområder</documentation>
+      <documentation>Områder med nedsatt konsesjonsgrense (boplikt) etter konsesjonsloven § 7, med tilhørende forskriftsreferanse og materielle vilkår.</documentation>
     </annotation>
   </element>
   <complexType name="BopliktområdeType">
@@ -13,72 +13,72 @@
           <element name="geometry" type="gml:GeometryPropertyType"/>
           <element minOccurs="0" name="lokalId" type="string">
             <annotation>
-              <documentation>lokalId</documentation>
+              <documentation>Unik identifikator (UUID) for bopliktområdet.</documentation>
             </annotation>
           </element>
           <element minOccurs="0" name="kommunenavn">
             <annotation>
-              <documentation>kommunenavn</documentation>
+              <documentation>Offisielt navn på kommunen bopliktområdet tilhører, med språk og rekkefølge.</documentation>
             </annotation>
           </element>
           <element minOccurs="0" name="kommunenummer" type="string">
             <annotation>
-              <documentation>kommunenummer</documentation>
+              <documentation>Firesifret kommunenummer for kommunen bopliktområdet tilhører.</documentation>
             </annotation>
           </element>
           <element minOccurs="0" name="forskriftsreferanse" type="string">
             <annotation>
-              <documentation>forskriftsreferanse</documentation>
+              <documentation>URL til forskrift (Lovdata).</documentation>
             </annotation>
           </element>
           <element minOccurs="0" name="ikrafttredelse" type="dateTime">
             <annotation>
-              <documentation>ikrafttredelse</documentation>
+              <documentation>Tidspunkt for forskriftens ikrafttredelse.</documentation>
             </annotation>
           </element>
           <element minOccurs="0" name="opphevelse" type="dateTime">
             <annotation>
-              <documentation>opphevelse</documentation>
+              <documentation>Tidspunkt for forskriftens opphevelse, dersom fastsatt.</documentation>
             </annotation>
           </element>
           <element minOccurs="0" name="oppdateringsdato" type="dateTime">
             <annotation>
-              <documentation>oppdateringsdato</documentation>
+              <documentation>Tidspunkt for siste endring på objektet.</documentation>
             </annotation>
           </element>
           <element minOccurs="0" name="malemetode" type="string">
             <annotation>
-              <documentation>malemetode</documentation>
+              <documentation>Metode som ligger til grunn for registrering av bopliktområdene.</documentation>
             </annotation>
           </element>
           <element minOccurs="0" name="gjelderKunDelAvKommunen" type="boolean">
             <annotation>
-              <documentation>gjelderKunDelAvKommunen</documentation>
+              <documentation>Angir om bopliktområdet kun gjelder deler av kommunen (true) eller hele kommunen (false).</documentation>
             </annotation>
           </element>
           <element minOccurs="0" name="gjelderForBruktSomHelarsbolig" type="boolean">
             <annotation>
-              <documentation>gjelderForBruktSomHelarsbolig</documentation>
+              <documentation>Angir om nedsatt konsesjonsgrense med boplikt gjelder for bebygd eiendom som er eller har vært brukt som helårsbolig.</documentation>
             </annotation>
           </element>
           <element minOccurs="0" name="gjelderForBoligIkkeTattIBruk" type="boolean">
             <annotation>
-              <documentation>gjelderForBoligIkkeTattIBruk</documentation>
+              <documentation>Angir om nedsatt konsesjonsgrense med boplikt gjelder for bolig under oppføring eller bolig som ikke er tatt i bruk som helårsbolig.</documentation>
             </annotation>
           </element>
           <element minOccurs="0" name="gjelderForUbebygdBoligtomt" type="boolean">
             <annotation>
-              <documentation>gjelderForUbebygdBoligtomt</documentation>
+              <documentation>Angir om nedsatt konsesjonsgrense med boplikt gjelder for ubebygd tomt regulert til boligformål.</documentation>
             </annotation>
           </element>
           <element minOccurs="0" name="harUnntakFraSlektskapsunntak" type="boolean">
             <annotation>
-              <documentation>harUnntakFraSlektskapsunntak</documentation>
+              <documentation>Angir om kommunen har innført unntak fra slektskapsunntaket.</documentation>
             </annotation>
           </element>
           <element minOccurs="0" name="andreLokaleAvgrensninger" type="string">
             <annotation>
-              <documentation>andreLokaleAvgrensninger</documentation>
+              <documentation>Andre lokale begrensninger eller vilkår som ikke dekkes av de andre feltene.</documentation>
             </annotation>
           </element>
         </sequence>

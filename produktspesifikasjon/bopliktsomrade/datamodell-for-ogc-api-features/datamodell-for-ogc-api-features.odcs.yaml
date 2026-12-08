@@ -82,7 +82,8 @@ schema:
   physicalName: bopliktomr_de
   logicalType: object
   physicalType: table
-  description: Bopliktområder
+  description: Områder med nedsatt konsesjonsgrense (boplikt) etter konsesjonsloven
+    § 7, med tilhørende forskriftsreferanse og materielle vilkår.
   customProperties:
   - property: sosiObjektType
     value: Bopliktområde
@@ -100,44 +101,50 @@ schema:
       value: EPSG:25833
   - name: lokalId
     logicalType: string
-    description: lokalId
+    description: Unik identifikator (UUID) for bopliktområdet.
     primaryKey: true
   - name: kommunenavn
     logicalType: string
-    description: kommunenavn
+    description: Offisielt navn på kommunen bopliktområdet tilhører, med språk og
+      rekkefølge.
   - name: kommunenummer
     logicalType: string
-    description: kommunenummer
+    description: Firesifret kommunenummer for kommunen bopliktområdet tilhører.
   - name: forskriftsreferanse
     logicalType: string
-    description: forskriftsreferanse
+    description: URL til forskrift (Lovdata).
   - name: ikrafttredelse
     logicalType: string
-    description: ikrafttredelse
+    description: Tidspunkt for forskriftens ikrafttredelse.
   - name: opphevelse
     logicalType: string
-    description: opphevelse
+    description: Tidspunkt for forskriftens opphevelse, dersom fastsatt.
   - name: oppdateringsdato
     logicalType: string
-    description: oppdateringsdato
+    description: Tidspunkt for siste endring på objektet.
   - name: malemetode
     logicalType: string
-    description: malemetode
+    description: Metode som ligger til grunn for registrering av bopliktområdene.
   - name: gjelderKunDelAvKommunen
     logicalType: boolean
-    description: gjelderKunDelAvKommunen
+    description: Angir om bopliktområdet kun gjelder deler av kommunen (true) eller
+      hele kommunen (false).
   - name: gjelderForBruktSomHelarsbolig
     logicalType: boolean
-    description: gjelderForBruktSomHelarsbolig
+    description: Angir om nedsatt konsesjonsgrense med boplikt gjelder for bebygd
+      eiendom som er eller har vært brukt som helårsbolig.
   - name: gjelderForBoligIkkeTattIBruk
     logicalType: boolean
-    description: gjelderForBoligIkkeTattIBruk
+    description: Angir om nedsatt konsesjonsgrense med boplikt gjelder for bolig under
+      oppføring eller bolig som ikke er tatt i bruk som helårsbolig.
   - name: gjelderForUbebygdBoligtomt
     logicalType: boolean
-    description: gjelderForUbebygdBoligtomt
+    description: Angir om nedsatt konsesjonsgrense med boplikt gjelder for ubebygd
+      tomt regulert til boligformål.
   - name: harUnntakFraSlektskapsunntak
     logicalType: boolean
-    description: harUnntakFraSlektskapsunntak
+    description: Angir om kommunen har innført unntak fra slektskapsunntaket.
   - name: andreLokaleAvgrensninger
     logicalType: string
-    description: andreLokaleAvgrensninger
+    description: Andre lokale begrensninger eller vilkår som ikke dekkes av de andre
+      feltene.
