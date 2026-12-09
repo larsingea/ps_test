@@ -1,7 +1,7 @@
 metadataId: d1422d17-6d95-4ef1-96ab-8af31744dd63
 output_directory: produktspesifikasjon
 product_slug: turrutebasen
-updated: '2026-11-23'
+updated: '2026-12-09'
 scopes:
 - name: Leveransemodell turruter
   url: inputs/turrutebasen/leveransemodell-turruter.feature_types.json
