@@ -1,0 +1,11 @@
+dataset_title: Testdatasett
+dataset_abstract: Må ha litt tekst
+dataset_organization: Kartverket
+output_directory: produktspesifikasjon
+product_slug: testdatasett
+updated: '2026-12-09'
+scopes:
+- name: Egen datamodell
+  url: inputs/testdatasett/egen-datamodell.feature_types.json
+  generator: custom
+  description: Datamodell (Egen datamodell)
