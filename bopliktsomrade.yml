@@ -4,7 +4,7 @@ dataset_abstract: Konsesjonsområder for boplikt
 dataset_organization: Landbruksdirektoratet
 output_directory: produktspesifikasjon
 product_slug: bopliktsomrade
-updated: '2026-11-24'
+updated: '2026-12-15'
 outputs: geopackage,jsonschema,xsd,odcs
 target_namespace: https://skjema.geonorge.no/SOSI/produktspesifikasjon/bopliktsomrade/bopliktomrade-multipolygon/1.0
 scopes:
